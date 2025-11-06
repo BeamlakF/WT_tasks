@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Beam</title>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Me</a></li>
+        <li><a href="#">Download CV</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Skills</a></li>
+        <li><a href="#">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+    <section>
+      <h1>Hello! This is Beamlak.</h1>
+      <h2>Software Engineer and Designer</h2>
+      <img src="./images/Beam.jpg" alt="Portrait of Beamlak" class="rect-image" />
+      <p>
+        Junior Software Engineer with a strong foundation in web development, backend systems, and UI/UX and
+        graphic design. Experienced in building secure and scalable web applications using Django and Node.js.
+        Passionate about continuous learning in data structures and algorithms.
+      </p>
+    </section>
+
+    <section>
+      <h3>Experiences</h3>
+      <ul>
+        <li>
+          <strong>Graphic Design Intern</strong> <em>Halwote Hareg Design Studio</em>
+          <p>Designed branding materials for clients. Created user-friendly experiences based on client requirements.</p>
+        </li>
+        <li>
+          <strong>Participant in the Software Development Program</strong> <em>Women Techsters Bootcamp</em>
+          <p>Attending classes focused on empowering women in technology and enhancing technical expertise.</p>
+        </li>
+        <li>
+          <strong>Software Engineering Student</strong> <em>ALX Africa</em>
+          <p>Completed an intensive software engineering program focused on problem-solving, collaboration, and real-world project development.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== DEVELOPMENT PORTFOLIO ===== -->
+    <section id="portfolio">
+      <h3>Development Portfolio</h3>
+      <div class="portfolio-grid">
+        <article>
+          <img src="./images/job.png" alt="Job Platform Project Preview" />
+          <h4>Job Platform Backend</h4>
+          <p><em>Django, JWT Auth, PostgreSQL, Swagger API</em></p>
+          <p>Built a RESTful API with secure authentication and documentation.</p>
+        </article>
+
+        <article>
+          <img src="./images/Beam.png" alt="Portfolio Website Screenshot" />
+          <h4>Portfolio Websites</h4>
+          <p><em>React, Django, PostgreSQL</em></p>
+          <p>Developed full-stack portfolio websites showcasing professional work.</p>
+        </article>
+
+        <article>
+          <img src="./images/Library.png" alt="Smart Library Project Preview" />
+          <h4>Smart Library Management API</h4>
+          <p><em>Django, Swagger, Redis, Docker</em></p>
+          <p>Developed a scalable API with caching and containerization.</p>
+        </article>
+
+        <article>
+          <img src="./images/TaskFlow.png" alt="TaskFLOW Project Preview" />
+          <h4>TaskFLOW - Team Task Manager</h4>
+          <p><em>Django, JWT Auth, PostgreSQL</em></p>
+          <p>Developed a scalable API for team and task management.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== DESIGN PORTFOLIO ===== -->
+    <section id="design-portfolio">
+      <h3>Design Portfolio</h3>
+      <div class="design-gallery">
+        <figure>
+          <img src="./images/logo-collection.jpg" alt="Logo Design Collection" />
+          <figcaption>Brand logo collection for local businesses and startups.</figcaption>
+        </figure>
+        <figure>
+          <img src="./images/poster-series.jpg" alt="Event Poster Designs" />
+          <figcaption>Creative poster designs for cultural and educational events.</figcaption>
+        </figure>
+        <figure>
+          <img src="./images/ui-dashboard.jpg" alt="UI Dashboard Mockup" />
+          <figcaption>UI/UX mockup for a modern admin dashboard interface.</figcaption>
+        </figure>
+        <figure>
+          <img src="./images/mobile-app-ui.jpg" alt="Mobile App UI Design" />
+          <figcaption>Clean, minimal mobile app design concept focused on usability.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills">
+      <h3>Skills</h3>
+      <div class="skill"><label>Django</label><div class="progress-bar"><div class="fill" style="--target-width:70%"></div></div></div>
+      <div class="skill"><label>HTML</label><div class="progress-bar"><div class="fill" style="--target-width:60%"></div></div></div>
+      <div class="skill"><label>CSS</label><div class="progress-bar"><div class="fill" style="--target-width:50%"></div></div></div>
+      <div class="skill"><label>JavaScript</label><div class="progress-bar"><div class="fill" style="--target-width:50%"></div></div></div>
+      <div class="skill"><label>React</label><div class="progress-bar"><div class="fill" style="--target-width:20%"></div></div></div>
+      <div class="skill"><label>Node.js</label><div class="progress-bar"><div class="fill" style="--target-width:40%"></div></div></div>
+      <div class="skill"><label>Adobe CC</label><div class="progress-bar"><div class="fill" style="--target-width:90%"></div></div></div>
+    </section>
+
+    <section id="contact">
+      <h3>Contact Me</h3>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your name" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="Your email" required>
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Write your message here..." required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Me</a></li>
+          <li><a href="#">Download CV</a></li>
+          <li><a href="#">Portfolio</a></li>
+          <li><a href="#">Skills</a></li>
+          <li><a href="#">Contact Me</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-address">
+        <h4>Find Me At</h4>
+        <p>Addis Ababa University - CTBE</p>
+        <p><a href="https://www.linkedin.com/in/beamlak-fekadu-979033322/" target="_blank">LinkedIn</a></p>
+        <p><a href="https://github.com/BeamlakF" target="_blank">GitHub</a></p>
+        <p><a href="mailto:beamlakfekadu562@gmail.com">beamlakfekadu562@gmail.com</a></p>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2025 Beamlak Fekadu | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
